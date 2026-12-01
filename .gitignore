@@ -1,0 +1,40 @@
+# Personal candidate data & application state
+profile.md
+applied_log.md
+ready/
+archive/
+
+# Compiled CVs & documents
+*.pdf
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Browser automation profiles, sessions & cookies
+browser_profile/
+browser_data/
+user_data/
+.playwright/
+.chromium/
+storage_state.json
+*cookies*
+*.sqlite
+*.sqlite3
+*.db
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
